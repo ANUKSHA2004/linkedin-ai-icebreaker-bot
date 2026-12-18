@@ -1,0 +1,9 @@
+gradio
+requests
+python-dotenv
+ibm-watsonx-ai
+llama-index
+llama-index-llms-ibm
+llama-index-embeddings-ibm
+numpy
+pandas
